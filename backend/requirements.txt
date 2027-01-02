@@ -1,7 +1,7 @@
 fastapi
 uvicorn[standard]
 opencv-python
-mediapipe
+mediapipe>=1.5.0
 numpy
 python-dotenv
 sqlalchemy
